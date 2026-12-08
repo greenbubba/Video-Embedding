@@ -1,0 +1,17 @@
+body {
+    background-color: #e6e6e6;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.step {
+    background-color: white;
+    padding: 20px;
+    border: 2px solid #333;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
